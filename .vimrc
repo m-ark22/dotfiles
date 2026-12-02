@@ -176,16 +176,16 @@ endfunction
 function! s:on_lsp_buffer_enabled() abort
   setlocal omnifunc=lsp#complete
   if exists('+tagfunc') | setlocal tagfunc=lsp#tagfunc | endif
-  nmap <buffer> gd <plug>(lsp-definition)
-  nmap <buffer> gs <plug>(lsp-document-symbol-search)
-  nmap <buffer> gS <plug>(lsp-workspace-symbol-search)
-  nmap <buffer> gr <plug>(lsp-references)
-  nmap <buffer> gi <plug>(lsp-implementation)
-  nmap <buffer> [g <plug>(lsp-previous-diagnostic)
-  nmap <buffer> ]g <plug>(lsp-next-diagnostic)
-  nmap <buffer> K <plug>(lsp-hover)
-  nmap <buffer> <leader>rn <plug>(lsp-rename)
-  nmap <buffer> <leader>ca <plug>(lsp-code-action)
+  nnoremap <buffer> gd <plug>(lsp-definition)
+  nnoremap <buffer> gs <plug>(lsp-document-symbol-search)
+  nnoremap <buffer> gS <plug>(lsp-workspace-symbol-search)
+  nnoremap <buffer> gr <plug>(lsp-references)
+  nnoremap <buffer> gi <plug>(lsp-implementation)
+  nnoremap <buffer> [g <plug>(lsp-previous-diagnostic)
+  nnoremap <buffer> ]g <plug>(lsp-next-diagnostic)
+  nnoremap <buffer> K <plug>(lsp-hover)
+  nnoremap <buffer> <leader>rn <plug>(lsp-rename)
+  nnoremap <buffer> <leader>ca <plug>(lsp-code-action)
 endfunction
 
 augroup lsp_install
@@ -200,10 +200,10 @@ augroup END
 
 colorscheme ondark
 
-nmap <silent> <Leader>dg <Plug>(doge-generate)
+nnoremap <silent> <Leader>dg <Plug>(doge-generate)
 
-nmap <silent> <leader>t <Cmd>TestNearest<CR>
-nmap <silent> <leader>T <Cmd>TestFile<CR>
-nmap <silent> <leader>a <Cmd>TestSuite<CR>
-nmap <silent> <leader>l <Cmd>TestLast<CR>
-nmap <silent> <leader>g <Cmd>TestVisit<CR>
+nnoremap <silent> <leader>t <Cmd>TestNearest<CR>
+nnoremap <silent> <leader>T <Cmd>TestFile<CR>
+nnoremap <silent> <leader>a <Cmd>TestSuite<CR>
+nnoremap <silent> <leader>l <Cmd>TestLast<CR>
+nnoremap <silent> <leader>g <Cmd>TestVisit<CR>
